@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a[100], n, i, search, found = 0;
+
+    cout << "Enter number of elements: ";
+    cin >> n;
+
+    cout << "Enter array elements:\n";
+
+    for(i = 0; i < n; i++)
+    {
+        cin >> a[i];
+    }
+
+    cout << "Enter element to search: ";
+    cin >> search;
+
+    for(i = 0; i < n; i++)
+    {
+        if(a[i] == search)
+        {
+            found = 1;
+            break;
+        }
+    }
+
+    if(found == 1)
+        cout << "Element found at position " << i + 1;
+    else
+        cout << "Element not found";
+
+    return 0;
+}
